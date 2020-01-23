@@ -1,1 +1,7 @@
-Welcome to the SwiftMarkup wiki!
+# Types
+
+- [`Documentation`](Documentation)
+
+# Protocols
+
+- [`DiscussionPart`](DiscussionPart)
