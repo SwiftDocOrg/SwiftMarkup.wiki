@@ -11,7 +11,7 @@ public struct Documentation
 
 ## Inheritance
 
-`Codable`, `Hashable`, `Equatable`
+`Codable`, `Equatable`, `Hashable`
 
 ---
 
@@ -130,16 +130,16 @@ public func encode(to encoder: Encoder) throws
 ```
 
 
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-
-
 ### ==(lhs:rhs:)
 
 ```swift
 public static func ==(lhs: Documentation, rhs: Documentation) -> Bool
+```
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
 ```
 
