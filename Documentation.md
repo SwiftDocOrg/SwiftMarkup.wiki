@@ -11,7 +11,7 @@ public struct Documentation
 
 ## Inheritance
 
-`Hashable`, `Codable`, `Equatable`
+`Codable`, `Hashable`, `Equatable`
 
 ---
 
@@ -78,6 +78,15 @@ var `throws`: String?
 ```
 
 
+### isEmpty
+
+Whether the documentation has any content.
+
+```swift
+var isEmpty: Bool
+```
+
+
 ### delimiter
 
 ```swift
@@ -114,17 +123,17 @@ public static func parse(_ text: String?) throws  -> Documentation
 A structured representation of the documentation.
 
 
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-
-
 ### encode(to:)
 
 ```swift
 public func encode(to encoder: Encoder) throws
+```
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
 ```
 
 

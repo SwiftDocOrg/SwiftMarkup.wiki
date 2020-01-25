@@ -1,1 +1,1 @@
-Generated at 2020-01-24T11:00:52+0000 using [swift-doc](https://github.com/SwiftDocOrg/swift-doc).
+Generated at 2020-01-25T15:36:28+0000 using [swift-doc](https://github.com/SwiftDocOrg/swift-doc).
