@@ -10,19 +10,7 @@ public struct Documentation
 
 [`DiscussionPart`](DiscussionPart)
 
-## Nested Types
-
-[`DiscussionPart.String.Documentation.Callout.Documentation.Documentation.Documentation.Documentation.CodingKeys`](DiscussionPart_String_Documentation_Callout_Documentation_Documentation_Documentation_Documentation_CodingKeys)
-
 ## Properties
-
-## summary
-
-The summary.
-
-``` swift
-var summary: String?
-```
 
 ## \`throws\`
 
@@ -30,14 +18,6 @@ The documented error throwing behavior.
 
 ``` swift
 var `throws`: String?
-```
-
-## parameters
-
-The documented parameters.
-
-``` swift
-var parameters: [(name: String, description: String)] = []
 ```
 
 ## discussionParts
@@ -56,6 +36,14 @@ Whether the documentation has any content.
 var isEmpty: Bool
 ```
 
+## parameters
+
+The documented parameters.
+
+``` swift
+var parameters: [(name: String, description: String)] = []
+```
+
 ## returns
 
 The documented return value.
@@ -64,7 +52,27 @@ The documented return value.
 var returns: String?
 ```
 
+## summary
+
+The summary.
+
+``` swift
+var summary: String?
+```
+
 ## Methods
+
+## \==(lhs:rhs:)
+
+``` swift
+public static func ==(lhs: Documentation, rhs: Documentation) -> Bool
+```
+
+## hash(into:)
+
+``` swift
+public func hash(into hasher: inout Hasher)
+```
 
 ## parse(\_:)
 
@@ -85,15 +93,3 @@ public static func parse(_ text: String?) throws -> Documentation
 ### Returns
 
 A structured representation of the documentation.
-
-## \==(lhs:rhs:)
-
-``` swift
-public static func ==(lhs: Documentation, rhs: Documentation) -> Bool
-```
-
-## hash(into:)
-
-``` swift
-public func hash(into hasher: inout Hasher)
-```
