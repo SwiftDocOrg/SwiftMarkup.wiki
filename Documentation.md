@@ -2,144 +2,82 @@
 
 Documentation for a Swift declaration.
 
-```swift
-public struct Documentation
+``` swift
+public struct Documentation: Equatable, Codable
 ```
-
-
----
 
 ## Inheritance
 
-`Codable`, `Equatable`, `Hashable`
-
----
-
-## Nested Types
-
-- `Documentation.Callout`
-- `Documentation.Callout.Delimiter`
-
----
-
-## Initializers
-
-### init(from:)
-
-```swift
-public init(from decoder: Decoder) throws
-```
-
+`Codable`, `Equatable`
 
 ## Properties
 
-### summary
+### `summary`
 
 The summary.
 
-```swift
+``` swift
 var summary: String?
 ```
 
-
-### discussionParts
+### `discussionParts`
 
 The text segments and callouts that comprise the discussion, if any.
 
-```swift
-var discussionParts: [DiscussionPart] = []
+``` swift
+var discussionParts: [DiscussionPart]
 ```
 
-
-### parameters
+### `parameters`
 
 The documented parameters.
 
-```swift
-var parameters: [(name: String, description: String)] = []
+``` swift
+var parameters: [Parameter]
 ```
 
-
-### returns
+### `returns`
 
 The documented return value.
 
-```swift
+``` swift
 var returns: String?
 ```
 
-
-### `throws`
+### `` `throws` ``
 
 The documented error throwing behavior.
 
-```swift
+``` swift
 var `throws`: String?
 ```
 
-
-### isEmpty
+### `isEmpty`
 
 Whether the documentation has any content.
 
-```swift
+``` swift
 var isEmpty: Bool
 ```
 
-
-### delimiter
-
-```swift
-var delimiter: Delimiter
-```
-
-
-### content
-
-```swift
-var content: String
-```
-
-
 ## Methods
 
-### parse(_:)
+### `parse(_:)`
 
 Create and return documentation from Swift Markup text.
 
-```swift
-public static func parse(_ text: String?) throws  -> Documentation
+``` swift
+public static func parse(_ text: String?) throws -> Documentation
 ```
 
   - Parameters
       - text: The documentation text in Swift Markup (CommonMark) format.
 
-### Parameters
+#### Throws
+
   - `CommonMark.Document.Error`
     if the provided text can't be parsed.
 
+#### Returns
 
-### Returns
 A structured representation of the documentation.
-
-
-### encode(to:)
-
-```swift
-public func encode(to encoder: Encoder) throws
-```
-
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Documentation, rhs: Documentation) -> Bool
-```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

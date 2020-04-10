@@ -1,21 +1,85 @@
 # DiscussionPart
 
-A part of the discussion (either text or a callout).
+A part of the discussion.
 
 ``` swift
-public protocol DiscussionPart
+public enum DiscussionPart
 ```
 
-## Conforming Types
+## Inheritance
 
-[`DiscussionPart.String.Documentation.Callout.Documentation.Documentation.Documentation.Documentation.CodingKeys.ParameterCodingKeys.Documentation.Callout`](DiscussionPart_String_Documentation_Callout_Documentation_Documentation_Documentation_Documentation_CodingKeys_ParameterCodingKeys_Documentation_Callout), [`DiscussionPart.String.Documentation.Callout.Documentation.Documentation.Documentation.Documentation.CodingKeys.ParameterCodingKeys.Documentation.Callout.Delimiter`](DiscussionPart_String_Documentation_Callout_Documentation_Documentation_Documentation_Documentation_CodingKeys_ParameterCodingKeys_Documentation_Callout_Delimiter), [`DiscussionPart.String.Documentation.Callout.Documentation`](DiscussionPart_String_Documentation_Callout_Documentation)
+`Codable`, `CustomStringConvertible`, `Equatable`
 
-## Requirements
+## Enumeration Cases
 
-## Documentation
-
-Documentation for a Swift declaration.
+### `blockQuote`
 
 ``` swift
-public struct Documentation
+case blockQuote(: BlockQuote)
+```
+
+### `callout`
+
+``` swift
+case callout(: Callout)
+```
+
+### `codeBlock`
+
+``` swift
+case codeBlock(: CodeBlock)
+```
+
+### `heading`
+
+``` swift
+case heading(: Heading)
+```
+
+### `htmlBlock`
+
+``` swift
+case htmlBlock(: HTMLBlock)
+```
+
+### `list`
+
+``` swift
+case list(: List)
+```
+
+### `paragraph`
+
+``` swift
+case paragraph(: Paragraph)
+```
+
+## Initializers
+
+### `init(from:)`
+
+``` swift
+public init(from decoder: Decoder) throws
+```
+
+## Properties
+
+### `description`
+
+``` swift
+var description: String
+```
+
+## Methods
+
+### `==(lhs:rhs:)`
+
+``` swift
+public static func ==(lhs: DiscussionPart, rhs: DiscussionPart) -> Bool
+```
+
+### `encode(to:)`
+
+``` swift
+public func encode(to encoder: Encoder) throws
 ```
