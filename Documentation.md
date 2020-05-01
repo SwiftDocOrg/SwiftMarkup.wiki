@@ -3,12 +3,12 @@
 Documentation for a Swift declaration.
 
 ``` swift
-public struct Documentation: Equatable, Codable
+public struct Documentation: Hashable, Codable
 ```
 
 ## Inheritance
 
-`Codable`, `Equatable`
+`Codable`, `Hashable`
 
 ## Properties
 
