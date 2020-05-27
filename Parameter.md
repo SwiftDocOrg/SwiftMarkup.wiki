@@ -8,6 +8,14 @@ public struct Parameter: Hashable, Codable
 
 `Codable`, `CustomStringConvertible`, `Hashable`
 
+## Initializers
+
+### `init(name:description:)`
+
+``` swift
+init(name: String, description: String)
+```
+
 ## Properties
 
 ### `name`

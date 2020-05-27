@@ -2,7 +2,7 @@
 <summary>Types</summary>
 
   - [Callout](/Callout)
-  - [Callout.Delimiter](/Callout_Delimiter)
+  - [Callout.Delimiter](/Callout.Delimiter)
   - [DiscussionPart](/DiscussionPart)
   - [Documentation](/Documentation)
   - [Parameter](/Parameter)

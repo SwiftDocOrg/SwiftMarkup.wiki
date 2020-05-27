@@ -10,6 +10,20 @@ public enum DiscussionPart
 
 `Codable`, `CustomStringConvertible`, `Equatable`
 
+## Initializers
+
+### `init?(_:)`
+
+``` swift
+init?(_ node: Node & Block)
+```
+
+### `init(from:)`
+
+``` swift
+public init(from decoder: Decoder) throws
+```
+
 ## Enumeration Cases
 
 ### `blockQuote`
@@ -52,14 +66,6 @@ case list(: List)
 
 ``` swift
 case paragraph(: Paragraph)
-```
-
-## Initializers
-
-### `init(from:)`
-
-``` swift
-public init(from decoder: Decoder) throws
 ```
 
 ## Properties

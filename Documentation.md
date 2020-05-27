@@ -70,9 +70,6 @@ Create and return documentation from Swift Markup text.
 public static func parse(_ text: String?) throws -> Documentation
 ```
 
-  - Parameters
-      - text: The documentation text in Swift Markup (CommonMark) format.
-
 #### Throws
 
   - `CommonMark.Document.Error`
