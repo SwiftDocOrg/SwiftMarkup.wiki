@@ -12,12 +12,6 @@ public enum DiscussionPart
 
 ## Initializers
 
-### `init?(_:)`
-
-``` swift
-init?(_ node: Node & Block)
-```
-
 ### `init(from:)`
 
 ``` swift

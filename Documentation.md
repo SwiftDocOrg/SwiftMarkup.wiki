@@ -25,7 +25,7 @@ var summary: String?
 The text segments and callouts that comprise the discussion, if any.
 
 ``` swift
-var discussionParts: [DiscussionPart]
+var discussionParts: [DiscussionPart] = []
 ```
 
 ### `parameters`
@@ -33,7 +33,7 @@ var discussionParts: [DiscussionPart]
 The documented parameters.
 
 ``` swift
-var parameters: [Parameter]
+var parameters: [Parameter] = []
 ```
 
 ### `returns`
@@ -69,6 +69,10 @@ Create and return documentation from Swift Markup text.
 ``` swift
 public static func parse(_ text: String?) throws -> Documentation
 ```
+
+  - Parameters
+    
+      - text: The documentation text in Swift Markup (CommonMark) format.
 
 #### Throws
 
