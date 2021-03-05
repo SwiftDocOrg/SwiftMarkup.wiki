@@ -17,7 +17,7 @@ public struct Documentation: Hashable, Codable
 The summary.
 
 ``` swift
-var summary: String?
+var summary: Paragraph?
 ```
 
 ### `discussionParts`
@@ -41,7 +41,7 @@ var parameters: [Parameter] = []
 The documented return value.
 
 ``` swift
-var returns: String?
+var returns: Document?
 ```
 
 ### `` `throws` ``
@@ -49,7 +49,7 @@ var returns: String?
 The documented error throwing behavior.
 
 ``` swift
-var `throws`: String?
+var `throws`: Document?
 ```
 
 ### `isEmpty`
@@ -59,6 +59,18 @@ Whether the documentation has any content.
 ``` swift
 var isEmpty: Bool
 ```
+
+Documentation is considered empty if all of the following criteria are met:
+
+  - Its `summary` property is `nil`
+
+  - Its `returns` property is `nil`
+
+  - Its `throws` property is `nil`
+
+  - Its `discussionParts` property is empty
+
+  - Its `parameters` property is empty
 
 ## Methods
 

@@ -1,5 +1,7 @@
 # Callout
 
+A documentation callout, such as a note, remark, or warning.
+
 ``` swift
 public struct Callout: Hashable, Codable
 ```

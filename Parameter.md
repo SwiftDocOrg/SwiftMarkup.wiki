@@ -1,5 +1,7 @@
 # Parameter
 
+A named parameter for a function, initializer, method, or subscript.
+
 ``` swift
 public struct Parameter: Hashable, Codable
 ```
@@ -12,14 +14,18 @@ public struct Parameter: Hashable, Codable
 
 ### `name`
 
+The name of the parameter.
+
 ``` swift
 let name: String
 ```
 
 ### `content`
 
+The documentation content for the parameter.
+
 ``` swift
-let content: String
+let content: Document
 ```
 
 ### `description`

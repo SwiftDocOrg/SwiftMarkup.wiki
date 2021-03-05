@@ -6,6 +6,9 @@ A part of the discussion.
 public enum DiscussionPart
 ```
 
+The `DiscussionPart` enumeration has cases for each type of block-level CommonMark node
+as well as Swift Markup callouts.
+
 ## Inheritance
 
 `Codable`, `CustomStringConvertible`, `Equatable`
@@ -22,11 +25,15 @@ public init(from decoder: Decoder) throws
 
 ### `blockQuote`
 
+A block quote.
+
 ``` swift
 case blockQuote(: BlockQuote)
 ```
 
 ### `callout`
+
+A callout, such as a note, remark, or warning.
 
 ``` swift
 case callout(: Callout)
@@ -34,11 +41,15 @@ case callout(: Callout)
 
 ### `codeBlock`
 
+A block of code.
+
 ``` swift
 case codeBlock(: CodeBlock)
 ```
 
 ### `heading`
+
+A heading.
 
 ``` swift
 case heading(: Heading)
@@ -46,11 +57,15 @@ case heading(: Heading)
 
 ### `htmlBlock`
 
+An HTML block.
+
 ``` swift
 case htmlBlock(: HTMLBlock)
 ```
 
 ### `list`
+
+A list.
 
 ``` swift
 case list(: List)
@@ -58,8 +73,18 @@ case list(: List)
 
 ### `paragraph`
 
+A paragraph.
+
 ``` swift
 case paragraph(: Paragraph)
+```
+
+### `thematicBreak`
+
+A thematic break.
+
+``` swift
+case thematicBreak(: ThematicBreak)
 ```
 
 ## Properties
