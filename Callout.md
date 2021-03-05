@@ -14,11 +14,15 @@ public struct Callout: Hashable, Codable
 
 ### `delimiter`
 
+The callout delimiter.
+
 ``` swift
 var delimiter: Delimiter
 ```
 
 ### `content`
+
+The content of the callout.
 
 ``` swift
 var content: String

@@ -1,12 +1,28 @@
 # Callout.Delimiter
 
+A label that marks the beginning of a callout.
+
 ``` swift
 public enum Delimiter
 ```
 
 ## Inheritance
 
-`CaseIterable`, `Codable`, `Hashable`, `String`
+`Codable`, `Hashable`, `RawRepresentable`
+
+## Initializers
+
+### `init?(rawValue:)`
+
+``` swift
+public init?(rawValue: String)
+```
+
+### `init(from:)`
+
+``` swift
+public init(from decoder: Decoder) throws
+```
 
 ## Enumeration Cases
 
@@ -277,3 +293,32 @@ case warning
 An example of using the `Warning` callout:
 
 > 
+
+### `custom`
+
+A callout with a custom title.
+
+``` swift
+case custom(: String)
+```
+
+An example of using a custom callout:
+
+  - Callout(Llama Spotting Tips):
+    Pack warm clothes with your binoculars.
+
+## Properties
+
+### `rawValue`
+
+``` swift
+var rawValue: String
+```
+
+## Methods
+
+### `encode(to:)`
+
+``` swift
+public func encode(to encoder: Encoder) throws
+```
