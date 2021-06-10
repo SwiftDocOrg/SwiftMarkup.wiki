@@ -3,7 +3,7 @@
 A named parameter for a function, initializer, method, or subscript.
 
 ``` swift
-public struct Parameter: Hashable, Codable
+public struct Parameter: Hashable, Codable 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public struct Parameter: Hashable, Codable
 The name of the parameter.
 
 ``` swift
-let name: String
+public let name: String
 ```
 
 ### `content`
@@ -25,11 +25,11 @@ let name: String
 The documentation content for the parameter.
 
 ``` swift
-let content: Document
+public let content: Document
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

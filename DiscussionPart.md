@@ -3,7 +3,7 @@
 A part of the discussion.
 
 ``` swift
-public enum DiscussionPart
+public enum DiscussionPart 
 ```
 
 The `DiscussionPart` enumeration has cases for each type of block-level CommonMark node
@@ -18,7 +18,7 @@ as well as Swift Markup callouts.
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Enumeration Cases
@@ -28,7 +28,7 @@ public init(from decoder: Decoder) throws
 A block quote.
 
 ``` swift
-case blockQuote(: BlockQuote)
+case blockQuote(BlockQuote)
 ```
 
 ### `callout`
@@ -36,7 +36,7 @@ case blockQuote(: BlockQuote)
 A callout, such as a note, remark, or warning.
 
 ``` swift
-case callout(: Callout)
+case callout(Callout)
 ```
 
 ### `codeBlock`
@@ -44,7 +44,7 @@ case callout(: Callout)
 A block of code.
 
 ``` swift
-case codeBlock(: CodeBlock)
+case codeBlock(CodeBlock)
 ```
 
 ### `heading`
@@ -52,7 +52,7 @@ case codeBlock(: CodeBlock)
 A heading.
 
 ``` swift
-case heading(: Heading)
+case heading(Heading)
 ```
 
 ### `htmlBlock`
@@ -60,7 +60,7 @@ case heading(: Heading)
 An HTML block.
 
 ``` swift
-case htmlBlock(: HTMLBlock)
+case htmlBlock(HTMLBlock)
 ```
 
 ### `list`
@@ -68,7 +68,7 @@ case htmlBlock(: HTMLBlock)
 A list.
 
 ``` swift
-case list(: List)
+case list(List)
 ```
 
 ### `paragraph`
@@ -76,7 +76,7 @@ case list(: List)
 A paragraph.
 
 ``` swift
-case paragraph(: Paragraph)
+case paragraph(Paragraph)
 ```
 
 ### `thematicBreak`
@@ -84,7 +84,7 @@ case paragraph(: Paragraph)
 A thematic break.
 
 ``` swift
-case thematicBreak(: ThematicBreak)
+case thematicBreak(ThematicBreak)
 ```
 
 ## Properties
@@ -92,19 +92,21 @@ case thematicBreak(: ThematicBreak)
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```
 
 ## Methods
 
-### `==(lhs:rhs:)`
-
-``` swift
-public static func ==(lhs: DiscussionPart, rhs: DiscussionPart) -> Bool
-```
-
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
+```
+
+## Operators
+
+### `==`
+
+``` swift
+public static func == (lhs: DiscussionPart, rhs: DiscussionPart) -> Bool 
 ```

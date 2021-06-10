@@ -3,7 +3,7 @@
 Documentation for a Swift declaration.
 
 ``` swift
-public struct Documentation: Hashable, Codable
+public struct Documentation: Hashable, Codable 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public struct Documentation: Hashable, Codable
 The summary.
 
 ``` swift
-var summary: Paragraph?
+public var summary: Paragraph?
 ```
 
 ### `discussionParts`
@@ -25,7 +25,7 @@ var summary: Paragraph?
 The text segments and callouts that comprise the discussion, if any.
 
 ``` swift
-var discussionParts: [DiscussionPart] = []
+public var discussionParts: [DiscussionPart] = []
 ```
 
 ### `parameters`
@@ -33,7 +33,7 @@ var discussionParts: [DiscussionPart] = []
 The documented parameters.
 
 ``` swift
-var parameters: [Parameter] = []
+public var parameters: [Parameter] = []
 ```
 
 ### `returns`
@@ -41,7 +41,7 @@ var parameters: [Parameter] = []
 The documented return value.
 
 ``` swift
-var returns: Document?
+public var returns: Document?
 ```
 
 ### `` `throws` ``
@@ -49,7 +49,7 @@ var returns: Document?
 The documented error throwing behavior.
 
 ``` swift
-var `throws`: Document?
+public var `throws`: Document?
 ```
 
 ### `isEmpty`
@@ -57,7 +57,7 @@ var `throws`: Document?
 Whether the documentation has any content.
 
 ``` swift
-var isEmpty: Bool
+public var isEmpty: Bool 
 ```
 
 Documentation is considered empty if all of the following criteria are met:
@@ -79,17 +79,16 @@ Documentation is considered empty if all of the following criteria are met:
 Create and return documentation from Swift Markup text.
 
 ``` swift
-public static func parse(_ text: String?) throws -> Documentation
+public static func parse(_ text: String?) throws -> Documentation 
 ```
 
-  - Parameters
-    
-      - text: The documentation text in Swift Markup (CommonMark) format.
+#### Parameters
+
+  - text: The documentation text in Swift Markup (CommonMark) format.
 
 #### Throws
 
-  - `CommonMark.Document.Error`
-    if the provided text can't be parsed.
+`CommonMark.Document.Error` if the provided text can't be parsed.
 
 #### Returns
 

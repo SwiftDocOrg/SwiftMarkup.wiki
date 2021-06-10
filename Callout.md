@@ -3,7 +3,7 @@
 A documentation callout, such as a note, remark, or warning.
 
 ``` swift
-public struct Callout: Hashable, Codable
+public struct Callout: Hashable, Codable 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public struct Callout: Hashable, Codable
 The callout delimiter.
 
 ``` swift
-var delimiter: Delimiter
+public var delimiter: Delimiter
 ```
 
 ### `content`
@@ -25,11 +25,11 @@ var delimiter: Delimiter
 The content of the callout.
 
 ``` swift
-var content: String
+public var content: String
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

@@ -3,7 +3,7 @@
 A label that marks the beginning of a callout.
 
 ``` swift
-public enum Delimiter
+public enum Delimiter: Hashable 
 ```
 
 ## Inheritance
@@ -15,13 +15,13 @@ public enum Delimiter
 ### `init?(rawValue:)`
 
 ``` swift
-public init?(rawValue: String)
+public init?(rawValue: String) 
 ```
 
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Enumeration Cases
@@ -62,8 +62,7 @@ case authors
 
 An example of using the `Authors` callout:
 
-  - Authors:
-    Plato
+> 
 
 Aristotle
 
@@ -299,7 +298,7 @@ An example of using the `Warning` callout:
 A callout with a custom title.
 
 ``` swift
-case custom(: String)
+case custom(String)
 ```
 
 An example of using a custom callout:
@@ -312,7 +311,7 @@ An example of using a custom callout:
 ### `rawValue`
 
 ``` swift
-var rawValue: String
+public var rawValue: String 
 ```
 
 ## Methods
@@ -320,5 +319,5 @@ var rawValue: String
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```
